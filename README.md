@@ -6,7 +6,7 @@ A responsive English-language Maharashtrian Hindu wedding invitation website bui
 - `index.html` — page content and sections
 - `style.css` — colours, typography, layout and mobile styling
 - `script.js` — live countdown, WhatsApp sharing, mobile navigation and scroll-reveal animations
-- `images/` — your three supplied couple photographs
+- `images/` — the Ganesha emblem used in the opening section
 
 ## Preview on your computer
 1. Extract this ZIP file.
@@ -67,3 +67,11 @@ The repeated top line about Ganesha and family has been removed. The text-only G
 
 ### Ganesha emblem (Version 9)
 The photographic Ganesh idol in the hero has been replaced with a clean, transparent-background Ganesha line-art emblem based on the image supplied by the user. The red artwork has been recoloured deep maroon to match the ivory, maroon and antique-gold wedding palette. Keep `images/ganesha-logo.png` when publishing.
+
+
+### Clean Ganesha artwork (Version 10)
+The emblem asset is a cleaned transparent PNG containing only the maroon Ganesha line-art. The screenshot's resolution label and Google Lens icon are not included. Use `images/ganesha-logo.png` in the published website.
+
+
+### Version 11
+The couple photo gallery and its Gallery navigation link have been removed as requested. The `images` folder is still required only for `ganesha-logo.png`, which appears in the opening invitation. You do not need to upload the couple photographs or the unused Ganesh idol photo.
