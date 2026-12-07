@@ -23,3 +23,7 @@ Upload the contents of this folder to the root of your GitHub repository (so `in
 
 ### Version 16 — Sketch-only photo selection
 The memories section now displays only `images/couple-illustration.webp`, the pencil-style couple sketch. The beach and engagement photographs are not displayed. The Ganesha emblem remains part of the invitation design.
+
+
+## Version 17 update
+There is only one couple illustration, so the separate Memories / Our Story gallery has been removed. The pencil-sketch portrait now appears within the main invitation, immediately after the couple and family introduction. The navigation no longer includes a Memories link.
