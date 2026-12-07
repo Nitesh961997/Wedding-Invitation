@@ -1,47 +1,25 @@
-# Nitesh & Mrunal — Wedding Invitation
+# Nitesh & Mrunal — Digital Lagna Patrika (Version 15)
 
-A responsive, English-language Maharashtrian wedding invitation website built with plain HTML, CSS and JavaScript. No framework, build process or paid hosting is required.
+A mobile-first, English-language digital wedding invitation inspired by the supplied Maharashtrian printed patrika.
 
 ## Included
-- Editorial-style ivory, maroon and antique-gold design
-- Ganesha emblem and animated opening
-- Countdown to the ceremony on 4 January 2027 at 11:35 AM
-- Our story and wedding-day programme
-- Couple photo gallery
-- Venue details for Jupyter Hall, 6th Floor, Le Vivanta
-- Embedded map and Google Maps directions
-- WhatsApp sharing with invitation details
-- Responsive mobile navigation and accessibility support
+- Patrika-inspired cream paper, vermilion red and antique-gold design
+- Ganesha emblem and traditional invitation framing
+- Family introduction and wedding invitation wording
+- Countdown to 4 January 2027, 11:35 AM IST
+- Memory sequence: First Roka placeholder, a day by the sea, engagement
+- Le Vivanta Banquets, Jupyter Hall, 6th Floor, Virar East
+- Google Maps embed, directions link and WhatsApp sharing
+- Responsive mobile navigation and reduced-motion support
 
-## Files
-- `index.html` — page content and metadata
-- `style.css` — complete responsive design
-- `script.js` — countdown, WhatsApp sharing, navigation and reveal effects
-- `images/` — Ganesha emblem and the three supplied couple photographs
+## Before publishing
+1. Replace the First Roka placeholder with the actual Roka photograph. Save it as `images/roka.webp` and replace the placeholder block in `index.html` with an image element.
+2. Confirm whether you want to add Mrunal's father's surname after Smt. Sangeeta and Shri Shrikant. It has intentionally not been guessed from the photograph.
+3. The invitation uses the parent first names legible in the supplied patrika: Shri Yashwant and Smt. Yogita Kavathankar; Shri Shrikant and Smt. Sangeeta.
 
-## Preview locally
-1. Extract the ZIP.
-2. Open the `nitesh_mrunal_wedding` folder in VS Code.
-3. Open `index.html` in a browser, or use the VS Code Live Server extension.
-4. The map and Google Fonts need an internet connection.
+## GitHub Pages
+Upload the contents of this folder to the root of your GitHub repository (so `index.html` is at the repository root), commit the changes, then enable GitHub Pages from Settings → Pages → Deploy from a branch → `main` → `/ (root)`.
 
-## Publish with GitHub Pages
-1. Create or open your GitHub repository.
-2. Upload the contents of this folder (not the outer ZIP).
-3. Keep the `images` folder and its files in the repository root alongside `index.html`.
-4. Commit the changes.
-5. Open **Settings → Pages**.
-6. Select **Deploy from a branch**, choose `main` and `/(root)`, then save.
-7. Wait for GitHub Pages to publish your site.
 
-## Update details
-- Wedding date/time: `script.js` (`new Date(2027, 0, 4, 11, 35, 0)`).
-- Names, invitation copy, schedule and venue address: `index.html`.
-- Google Maps link and map coordinates: venue section in `index.html`.
-- Photos and Ganesha artwork: files in `images/`.
-
-## Before sharing
-- Open the published link on both desktop and mobile.
-- Check the date, 11:35 AM ceremony time, Jupyter Hall and address.
-- Verify the map pin and WhatsApp share link.
-- GitHub Pages repositories configured as public are visible to anyone with the link.
+### Version 16 — Sketch-only photo selection
+The memories section now displays only `images/couple-illustration.webp`, the pencil-style couple sketch. The beach and engagement photographs are not displayed. The Ganesha emblem remains part of the invitation design.
