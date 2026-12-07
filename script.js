@@ -53,3 +53,87 @@ if (shareButton) {
   update();
   window.setInterval(update, 1000);
 })();
+
+
+// Elegant entrance reveals as guests scroll through the invitation.
+(() => {
+  const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (reduceMotion) return;
+
+  const revealTargets = [
+    '.invitation > .section-overline',
+    '.invitation > h2',
+    '.names-panel',
+    '.invitation-portrait',
+    '.wedding-details',
+    '.venue-section > .section-overline',
+    '.venue-section > h2',
+    '.venue-card',
+    '.map-wrap',
+    '.countdown-section',
+    '.closing'
+  ];
+
+  const elements = revealTargets.flatMap(selector => Array.from(document.querySelectorAll(selector)));
+  elements.forEach((element, index) => {
+    element.classList.add('reveal-on-scroll');
+    if (index % 4 === 1) element.classList.add('delay-1');
+    if (index % 4 === 2) element.classList.add('delay-2');
+    if (index % 4 === 3) element.classList.add('delay-3');
+  });
+
+  document.body.classList.add('motion-ready');
+
+  if ('IntersectionObserver' in window) {
+    const observer = new IntersectionObserver((entries, currentObserver) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('is-visible');
+          currentObserver.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.14, rootMargin: '0px 0px -35px 0px' });
+    elements.forEach(element => observer.observe(element));
+  } else {
+    elements.forEach(element => element.classList.add('is-visible'));
+  }
+})();
+
+// Small gold sparkle accents when guests tap the invitation's main action.
+(() => {
+  const trigger = document.querySelector('.scroll-link');
+  if (!trigger || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  trigger.addEventListener('click', () => {
+    const frame = document.querySelector('.cover-frame');
+    if (!frame) return;
+    for (let i = 0; i < 9; i++) {
+      const sparkle = document.createElement('span');
+      sparkle.className = 'tap-sparkle';
+      sparkle.setAttribute('aria-hidden', 'true');
+      sparkle.style.setProperty('--sparkle-angle', `${i * 40}deg`);
+      frame.appendChild(sparkle);
+      window.setTimeout(() => sparkle.remove(), 900);
+    }
+  });
+})();
+
+
+
+// Ceremonial double-door reveal.
+(() => {
+  const screen = document.getElementById('opening-screen');
+  const openButton = document.getElementById('open-invitation');
+  if (!screen || !openButton) return;
+
+  const openInvitation = () => {
+    if (screen.classList.contains('is-opening') || screen.classList.contains('is-open')) return;
+    screen.classList.add('is-opening');
+    document.body.classList.remove('invitation-locked');
+    window.setTimeout(() => {
+      screen.classList.add('is-open');
+      screen.setAttribute('aria-hidden', 'true');
+    }, 1950);
+  };
+
+  openButton.addEventListener('click', openInvitation);
+})();

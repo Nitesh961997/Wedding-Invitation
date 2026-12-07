@@ -16,19 +16,67 @@
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
-<body>
+<body class="invitation-locked">\n
+
+  <section class="opening-screen door-opening" id="opening-screen" aria-label="Open wedding invitation">
+    <div class="door-stage">
+      <div class="door-backdrop">
+        <div class="door-backdrop-glow"></div>
+        <div class="door-backdrop-content">
+          <img src="images/ganesha-logo.png" alt="" class="door-backdrop-ganesha">
+          <p>॥ SHREE GANESHAYA NAMAH ॥</p>
+          <h1>Nitesh <i>&amp;</i> Mrunal</h1>
+          <span>04 January 2027 · Virar, Maharashtra</span>
+        </div>
+      </div>
+      <div class="door-leaf door-left" aria-hidden="true">
+        <div class="door-border">
+          <div class="door-inner-border">
+            <div class="door-top-ornament">❧</div>
+            <div class="door-ganesha-mark">ॐ</div>
+            <div class="door-panel door-panel-top"><span>✧</span></div>
+            <div class="door-panel door-panel-bottom"><span>❖</span></div>
+            <div class="door-bottom-ornament">❧</div>
+          </div>
+        </div>
+        <span class="door-handle door-handle-left"></span>
+      </div>
+      <div class="door-leaf door-right" aria-hidden="true">
+        <div class="door-border">
+          <div class="door-inner-border">
+            <div class="door-top-ornament">❧</div>
+            <div class="door-ganesha-mark">श्री</div>
+            <div class="door-panel door-panel-top"><span>✧</span></div>
+            <div class="door-panel door-panel-bottom"><span>❖</span></div>
+            <div class="door-bottom-ornament">❧</div>
+          </div>
+        </div>
+        <span class="door-handle door-handle-right"></span>
+      </div>
+      <div class="door-center-seam" aria-hidden="true"></div>
+      <button class="open-invitation-button door-open-button" id="open-invitation" type="button">
+        <span class="door-button-icon" aria-hidden="true">✧</span>
+        <span>OPEN INVITATION</span>
+        <span class="button-arrow" aria-hidden="true">↗</span>
+      </button>
+      <p class="door-hint">Tap to open the doors</p>
+    </div>
+    <p class="opening-footer">NITESH &amp; MRUNAL · SHUBH VIVAH</p>
+  </section>
+
   <a class="skip-link" href="#invitation">Skip to invitation</a>
   <header class="topbar">
     <a class="monogram" href="#home" aria-label="Nitesh and Mrunal home">N <span>&amp;</span> M</a>
     <button class="menu-button" aria-label="Open menu" aria-expanded="false" aria-controls="site-nav">☰</button>
     <nav id="site-nav" class="site-nav" aria-label="Main navigation">
-      <a href="#invitation">Invitation</a><a href="#venue">Venue</a>
+      <a href="#invitation">Invitation</a><a href="#celebration">The Day</a><a href="#venue">Venue</a>
     </nav>
   </header>
 
   <main>
     <section class="cover" id="home">
       <div class="cover-frame">
+        <div class="ambient-petals" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
         <div class="cover-topline">॥ SHREE GANESHAYA NAMAH ॥</div>
         <img class="ganesha" src="images/ganesha-logo.png" alt="Lord Ganesha emblem" fetchpriority="high">
         <h1>Nitesh <span>&amp;</span> Mrunal</h1>
@@ -69,7 +117,32 @@
       </div>
     </section>
 
-<section class="venue-section section" id="venue">
+
+    <section class="celebration-flow section" id="celebration">
+      <p class="section-overline">THE DAY WE CELEBRATE</p>
+      <h2>A day filled with <em>beautiful moments</em></h2>
+      <p class="flow-intro">We would love for you to be part of every moment.</p>
+      <div class="flow-track">
+        <article class="flow-step">
+          <span class="flow-number">01</span>
+          <span class="flow-icon" aria-hidden="true">❀</span>
+          <div><p class="flow-label">THE CEREMONY</p><h3>Wedding Ceremony</h3><p class="flow-time">11:35 AM</p></div>
+        </article>
+        <div class="flow-connector" aria-hidden="true"></div>
+        <article class="flow-step">
+          <span class="flow-number">02</span>
+          <span class="flow-icon" aria-hidden="true">♨</span>
+          <div><p class="flow-label">AFTER THE CEREMONY</p><h3>Lunch</h3><p class="flow-time">Following the ceremony</p></div>
+        </article>
+        <div class="flow-connector" aria-hidden="true"></div>
+        <article class="flow-step">
+          <span class="flow-number">03</span>
+          <span class="flow-icon" aria-hidden="true">✧</span>
+          <div><p class="flow-label">LET'S CELEBRATE</p><h3>Reception</h3><p class="flow-time">After lunch</p></div>
+        </article>
+      </div>
+    </section>
+\n<section class="venue-section section" id="venue">
       <p class="section-overline">WE LOOK FORWARD TO WELCOMING YOU</p>
       <h2>Join us at </h2>
       <div class="venue-card">
