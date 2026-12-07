@@ -29,3 +29,15 @@ The page sequence is now: opening cover → invitation and family names → coup
 
 
 Version 23: Removed horizontal divider lines framing the couple's names and rebuilt the invitation section as a continuous greeting-card message, followed by the couple portrait and wedding details. Kept ceremony time in English.
+
+
+Version 24: Added restrained gold floral flourishes, small ornamental separators, a refined portrait frame and subtle venue-card corner details. Existing wording, order, photos and mobile layout are retained.
+
+
+Version 25: Removed the WhatsApp sharing button and the bottom maroon footer strip (monogram/date line), as requested. All other invitation content and styling remain unchanged.
+
+
+Version 26: Fixed the groom and bride name blocks to remain side by side on desktop and mobile. Positioned decorative stars as overlays so they no longer disrupt the three-column layout.
+
+
+Version 27: Restored the maroon closing footer box at the end of the invitation with the sign-off 'MADE WITH LOVE · SHUBH VIVAH'. The removed WhatsApp share button remains removed.

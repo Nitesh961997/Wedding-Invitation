@@ -203,3 +203,216 @@
   .invitation-portrait { margin-top: 14px; }
   .wedding-details { margin-top: 18px; }
 }
+
+
+/* Version 24 — subtle Maharashtrian wedding-card ornamentation */
+.cover-frame {
+  position: relative;
+  overflow: hidden;
+}
+.cover-frame::before,
+.cover-frame::after {
+  position: absolute;
+  color: rgba(168, 137, 77, .62);
+  font-family: var(--serif);
+  font-size: clamp(25px, 4vw, 38px);
+  line-height: 1;
+  pointer-events: none;
+}
+.cover-frame::before {
+  content: "❧";
+  top: 18px;
+  left: 20px;
+  transform: rotate(-28deg);
+}
+.cover-frame::after {
+  content: "❧";
+  top: 18px;
+  right: 20px;
+  transform: scaleX(-1) rotate(-28deg);
+}
+.cover-topline {
+  position: relative;
+}
+.cover-topline::after {
+  content: "✧  ❀  ✧";
+  display: block;
+  margin: 12px auto 0;
+  color: #aa8a4e;
+  font-size: 13px;
+  letter-spacing: .28em;
+}
+.invitation.section {
+  position: relative;
+  isolation: isolate;
+}
+.invitation.section::before,
+.invitation.section::after {
+  position: absolute;
+  z-index: -1;
+  color: rgba(168, 137, 77, .42);
+  font-family: var(--serif);
+  font-size: 32px;
+  line-height: 1;
+  pointer-events: none;
+}
+.invitation.section::before {
+  content: "❧";
+  top: 25px;
+  left: max(12px, calc((100% - 680px) / 2));
+  transform: rotate(-25deg);
+}
+.invitation.section::after {
+  content: "❧";
+  top: 25px;
+  right: max(12px, calc((100% - 680px) / 2));
+  transform: scaleX(-1) rotate(-25deg);
+}
+.invitation .section-overline {
+  letter-spacing: .22em;
+}
+.invitation .names-panel {
+  position: relative;
+}
+.invitation .names-panel::before,
+.invitation .names-panel::after {
+  content: "✦";
+  display: block;
+  color: #b3965d;
+  font-size: 12px;
+  line-height: 1;
+  margin: 0 auto 8px;
+}
+.invitation .names-panel::after {
+  margin: 8px auto 0;
+}
+.invitation-portrait {
+  border: 1px solid rgba(168, 137, 77, .58);
+  outline: 1px solid rgba(168, 137, 77, .24);
+  outline-offset: 4px;
+  box-shadow: 0 10px 28px rgba(88, 55, 40, .08);
+}
+.wedding-details .ceremony-time {
+  position: relative;
+  display: table;
+  margin: 12px auto;
+  padding: 8px 22px;
+  border-top: 1px solid rgba(168, 137, 77, .45);
+  border-bottom: 1px solid rgba(168, 137, 77, .45);
+}
+.venue-card {
+  position: relative;
+}
+.venue-card::before,
+.venue-card::after {
+  content: "❧";
+  position: absolute;
+  top: 12px;
+  color: rgba(168, 137, 77, .5);
+  font-size: 23px;
+}
+.venue-card::before { left: 15px; transform: rotate(-25deg); }
+.venue-card::after { right: 15px; transform: scaleX(-1) rotate(-25deg); }
+@media (max-width: 680px) {
+  .cover-frame::before { top: 10px; left: 10px; font-size: 24px; }
+  .cover-frame::after { top: 10px; right: 10px; font-size: 24px; }
+  .invitation.section::before,
+  .invitation.section::after { top: 16px; font-size: 23px; }
+  .invitation.section::before { left: 8px; }
+  .invitation.section::after { right: 8px; }
+  .invitation .names-panel::before,
+  .invitation .names-panel::after { font-size: 10px; }
+  .venue-card::before { left: 8px; top: 8px; font-size: 18px; }
+  .venue-card::after { right: 8px; top: 8px; font-size: 18px; }
+}
+
+
+/* Version 25 — remove WhatsApp sharing CTA and the maroon footer strip */
+.closing {
+  padding-bottom: 64px;
+}
+@media (max-width: 680px) {
+  .closing {
+    padding-bottom: 48px;
+  }
+}
+
+
+/* Version 26 — keep the groom and bride columns aligned side by side */
+.invitation .names-panel {
+  display: grid !important;
+  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr) !important;
+  align-items: center;
+  justify-items: center;
+  gap: clamp(10px, 3vw, 28px) !important;
+  width: min(100%, 760px);
+  position: relative;
+  padding: 20px 12px !important;
+  margin: 24px auto 18px;
+}
+.invitation .names-panel::before,
+.invitation .names-panel::after {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  margin: 0;
+  pointer-events: none;
+}
+.invitation .names-panel::before { top: 0; }
+.invitation .names-panel::after { bottom: 0; }
+.invitation .names-panel .name-block {
+  width: 100%;
+  min-width: 0;
+  text-align: center;
+}
+.invitation .names-panel .names-divider {
+  align-self: center;
+  justify-self: center;
+}
+@media (max-width: 680px) {
+  .invitation .names-panel {
+    grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr) !important;
+    gap: 7px !important;
+    padding: 18px 2px !important;
+  }
+  .invitation .names-panel .name-block h3 {
+    font-size: clamp(23px, 6vw, 30px);
+  }
+  .invitation .names-panel .name-block p {
+    font-size: clamp(11px, 3.1vw, 13px);
+    line-height: 1.45;
+    overflow-wrap: anywhere;
+  }
+  .invitation .names-panel .name-block span {
+    font-size: 8px;
+  }
+  .invitation .names-panel .names-divider {
+    font-size: 25px;
+  }
+}
+
+
+/* Version 27 — restore the maroon closing box and its sign-off */
+footer.closing-footer {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  min-height: 74px;
+  margin: 0;
+  padding: 22px 16px;
+  background: #702633;
+  color: #d9c49a;
+  text-align: center;
+  border: 0;
+}
+footer.closing-footer small {
+  display: block;
+  margin: 0;
+  color: #d9c49a;
+  font-family: var(--sans, Arial, sans-serif);
+  font-size: 9px;
+  font-weight: 600;
+  letter-spacing: .2em;
+  line-height: 1.5;
+}
