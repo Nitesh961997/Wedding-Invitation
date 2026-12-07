@@ -41,3 +41,15 @@ Version 26: Fixed the groom and bride name blocks to remain side by side on desk
 
 
 Version 27: Restored the maroon closing footer box at the end of the invitation with the sign-off 'MADE WITH LOVE · SHUBH VIVAH'. The removed WhatsApp share button remains removed.
+
+
+Version 28: Added elegant entrance animations, floating gold petals on the cover, scroll-triggered section reveals, gentle Ganesha and ornament glow, subtle portrait and venue hover motion, animated footer flourishes, and reduced-motion accessibility support. Existing invitation text, images, venue, countdown, side-by-side names and footer are retained.
+
+
+Version 29: Reimagined the visual direction as a cinematic royal wedding invitation with a wine-burgundy hero, gilded ivory invitation panel, editorial names layout, dramatic venue card, jewel-toned countdown, refined closing note and richer motion. Preserved all wedding details, photographs, side-by-side family names, maps and closing Shubh Vivah footer.
+
+
+Version 30: Added a full-screen interactive tap-to-open invitation card with Ganesha, names, date, gold accents, animated card reveal and sparkles. Added a celebration timeline for the confirmed wedding ceremony (11:35 AM), lunch following the ceremony, and reception after lunch. Added a The Day navigation link. No RSVP database or unconfirmed timings were added.
+
+
+Version 31: Replaced the tap-to-open card with a full-screen ornate double-door entrance. Guests tap OPEN INVITATION and the two burgundy-and-gold doors swing outward to reveal the invitation underneath. Mobile responsive; reduced-motion preference supported.
