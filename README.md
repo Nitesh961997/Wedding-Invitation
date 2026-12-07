@@ -16,3 +16,9 @@ A mobile-friendly digital Maharashtrian wedding invitation.
 Upload `index.html`, `style.css`, `script.js`, and the complete `images/` folder to the repository root. In GitHub, open Settings → Pages and enable deployment from the `main` branch and `/ (root)` folder.
 
 The RSVP/database functionality is intentionally not included in this version.
+
+
+Version 20: Restored live countdown to 4 January 2027, 11:35 AM IST; corrected bride's family line to 'Daughter of Shri Deepak & Smt. Sangeeta Nagpure'; adjusted cover date/button spacing to prevent overlap.
+
+
+Version 21: Updated the family blessing wording to say '...as we begin this beautiful new chapter' (we instead of they), placed before the couple portrait.
