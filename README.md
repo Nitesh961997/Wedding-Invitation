@@ -53,3 +53,6 @@ Version 30: Added a full-screen interactive tap-to-open invitation card with Gan
 
 
 Version 31: Replaced the tap-to-open card with a full-screen ornate double-door entrance. Guests tap OPEN INVITATION and the two burgundy-and-gold doors swing outward to reveal the invitation underneath. Mobile responsive; reduced-motion preference supported.
+
+
+Map fix: Updated the embedded Google Maps URL to the maps.google.com output=embed endpoint, set eager loading, retained the verified venue coordinates (19.4391917, 72.821716), and added a visible fallback link that opens directions in Google Maps if the embedded map does not load.

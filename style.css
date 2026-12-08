@@ -1253,3 +1253,36 @@ body.invitation-locked { overflow: hidden; }
   .door-leaf, .door-opening, .door-open-button { transition-duration: .01ms !important; }
   .door-backdrop-content { animation: none !important; }
 }
+
+/* Map reliability and mobile fallback */
+.map-wrap {
+  position: relative;
+  width: 100%;
+  min-height: 280px;
+  overflow: hidden;
+  border-radius: 2px;
+  background: #eadfc9;
+}
+.map-wrap iframe {
+  display: block;
+  width: 100%;
+  min-height: 280px;
+  border: 0;
+}
+.map-fallback {
+  margin: 12px auto 0;
+  text-align: center;
+  color: #806b59;
+  font: 14px/1.6 "DM Sans", sans-serif;
+}
+.map-fallback span { margin-right: 6px; }
+.map-fallback a {
+  color: #702638;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  font-weight: 600;
+}
+@media (max-width: 680px) {
+  .map-wrap, .map-wrap iframe { min-height: 250px; }
+  .map-fallback { padding: 0 10px; font-size: 12px; }
+}
